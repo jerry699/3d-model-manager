@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# Data directory (user-local, created at runtime)
+~/.modbox/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.so
+
+# macOS
+.DS_Store
+.DS_Store?
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.swp
+*.swo
+*.bak
+*.final*
+
+# Packaging
+*.dmg
+*.app
